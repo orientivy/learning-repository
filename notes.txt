@@ -1,0 +1,5 @@
+自定义悬浮下拉组件（.hover-dropdown）即可实现鼠标移入秒开、移出自动收起，且结构清晰
+
+git add .
+git commit -m "update: 2026年12月13日"
+git push
